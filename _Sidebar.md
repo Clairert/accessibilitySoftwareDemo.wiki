@@ -2,9 +2,9 @@
 
 * **[Information for Dev's](https://github.com/Clairert/accessibilitySoftwareDemo/wiki/Information-For-Devs)**
     *  **[Classes](https://github.com/Clairert/accessibilitySoftwareDemo/wiki/Classes)**
-        * **[DemoHome](https://github.com/Clairert/accessibilitySoftwareDemo/wiki/Classes#DemoHome)**
-        * **[Paint](https://github.com/Clairert/accessibilitySoftwareDemo/wiki/Classes#Paint)**
-        * **[PaintLines](https://github.com/Clairert/accessibilitySoftwareDemo/wiki/Classes#PaintLines)**
+        * **[DemoHome](https://github.com/Clairert/accessibilitySoftwareDemo/wiki/Classes#DemoHome-)**
+        * **[Paint](https://github.com/Clairert/accessibilitySoftwareDemo/wiki/Classes#Paint-)**
+        * **[PaintLines](https://github.com/Clairert/accessibilitySoftwareDemo/wiki/Classes#PaintLines-)**
 
 
     * **[External Libraries](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/wiki/External-Libraries)**
