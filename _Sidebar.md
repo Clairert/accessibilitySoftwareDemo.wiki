@@ -1,7 +1,10 @@
 * **[User Guide](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/wiki/User-Guide)**
 
 * **[Information for Dev's](https://github.com/Clairert/accessibilitySoftwareDemo/wiki/Information-For-Devs)**
-    * **[Creating GazeToolBar Installer](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/wiki/Creating-a-Installer-for-the-GazeToolBar)**
+    *  **[Classes](https://github.com/Clairert/accessibilitySoftwareDemo/wiki/Classes)**
+        * **[DemoHome](https://github.com/Clairert/accessibilitySoftwareDemo/wiki/Classes/#DemoHome)**
+        * **[Paint](https://github.com/Clairert/accessibilitySoftwareDemo/wiki/Classes/#Paint)**
+        * **[PaintLines](https://github.com/Clairert/accessibilitySoftwareDemo/wiki/Classes/#PaintLines)**
 
 
     * **[External Libraries](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/wiki/External-Libraries)**
