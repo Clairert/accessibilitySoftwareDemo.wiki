@@ -2,7 +2,7 @@ Decription of each class and how it is used.
 Further documentation is located at the [gazetoolbar wiki](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/wiki/Classes)
 
 --
-### DemoHome [](#DemoHome)
+### DemoHome [](https://github.com/Clairert/accessibilitySoftwareDemo/wiki/Classes/#DemoHome)
 
 **Purpose:** To display information about various aspects of Otago Polytechnic to the user. Also to create a Paint class when needed.
 
@@ -21,7 +21,7 @@ When the paint button is selected then a new paint class is created and opened.
 <br>
 
 ---
-### Paint [](#Paint)
+### Paint [](https://github.com/Clairert/accessibilitySoftwareDemo/wiki/Classes/#Paint)
 
 **Purpose:** To create lines on a canvas following users' eye movements and to specify the parameters of each line.
 
@@ -39,7 +39,7 @@ When the paint button is selected then a new paint class is created and opened.
 <br>
 
 ---
-### PaintLines [](#PaintLines)
+### PaintLines [](https://github.com/Clairert/accessibilitySoftwareDemo/wiki/Classes/#PaintLines)
 
 **Purpose:** To store information about a paintline and draw it to a canvas.
 
