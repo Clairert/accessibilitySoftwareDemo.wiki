@@ -1,6 +1,6 @@
 * **[User Guide](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/wiki/User-Guide)**
 
-* **[Information for Dev's](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/wiki)**
+* **[Information for Dev's](https://github.com/Clairert/accessibilitySoftwareDemo/wiki/Information-For-Devs)**
     * **[Creating GazeToolBar Installer](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/wiki/Creating-a-Installer-for-the-GazeToolBar)**
 
 
