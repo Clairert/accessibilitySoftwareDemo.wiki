@@ -1,4 +1,4 @@
-* **[User Guide](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/wiki/User-Guide)**
+* **[User Guide](https://github.com/Clairert/accessibilitySoftwareDemo/wiki/User-Guide)**
 
 * **[Information for Dev's](https://github.com/Clairert/accessibilitySoftwareDemo/wiki/Information-For-Devs)**
     *  **[Classes](https://github.com/Clairert/accessibilitySoftwareDemo/wiki/Classes)**
