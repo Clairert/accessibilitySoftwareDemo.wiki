@@ -57,7 +57,7 @@ The add funtion adds a new point to a list to be drawn. In the draw method it go
 <br>
 
 ---
-### CustomFixationDataStream [](https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/wiki/Classes/#CustomFixationDataStream )
+### CustomFixationDataStream [](https://github.com/Clairert/accessibilitySoftwareDemo/wiki/Classes/#CustomFixationDataStream )
 <img src="https://github.com/OtagoPolytechnic/OpenSourceWindowsGazeControl/blob/wiki_images/Classes/CustomFixationDataStream.PNG" align="right">
 
 **Purpose:** Provide stream of data that contains information about where a user's gaze is fixating on screen.
