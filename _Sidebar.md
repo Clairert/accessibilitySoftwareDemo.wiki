@@ -5,7 +5,7 @@
         * **[DemoHome](https://github.com/Clairert/accessibilitySoftwareDemo/wiki/Classes#DemoHome-)**
         * **[Paint](https://github.com/Clairert/accessibilitySoftwareDemo/wiki/Classes#Paint-)**
         * **[PaintLines](https://github.com/Clairert/accessibilitySoftwareDemo/wiki/Classes#PaintLines-)**
-        * **[PaintLines](https://github.com/Clairert/accessibilitySoftwareDemo/wiki/Classes##CustomFixationDataStream-)**
+        * **[CustomFixationDataStream](https://github.com/Clairert/accessibilitySoftwareDemo/wiki/Classes#CustomFixationDataStream-)**
 
 
     * **[Hardware](https://github.com/Clairert/accessibilitySoftwareDemo/wiki/Hardware)**
