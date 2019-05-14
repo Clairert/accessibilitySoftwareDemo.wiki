@@ -7,7 +7,7 @@
         * **[PaintLines](https://github.com/Clairert/accessibilitySoftwareDemo/wiki/Classes#PaintLines-)**
 
 
-    * **[External Libraries](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/wiki/External-Libraries)**
+    * **[Hardware](https://github.com/Clairert/accessibilitySoftwareDemo/wiki/Hardware)**
 
 * **EyeTracker SDK's**
     * **[Tobii EyeX](https://github.com/accessibilitysoftwarehub/OpenSourceWindowsGazeControl/wiki/EyeTracker-SDK's#tobii-eyex)**
